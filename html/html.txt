@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Гагарин · Новый цифровой ассистент</title>
+    <!-- Подключение шрифтов и иконок (не CSS) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Ссылка на внешний CSS (вы можете создать файл style.css с ранее предоставленными стилями) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo-area">
+            <div class="logo-icon">✈</div>
+            <div>
+                <div class="logo-text">ГАГАРИН</div>
+                <div class="logo-sub">МЕЖДУНАРОДНЫЙ АЭРОПОРТ</div>
+            </div>
+        </div>
+        <div class="nav-desktop">
+            <a href="#">Сервисы</a>
+            <a href="#">Онлайн-табло</a>
+            <a href="#">Пассажирам</a>
+            <a href="#">Бизнес</a>
+            <a href="#">Парковка</a>
+        </div>
+        <div class="right-actions">
+            <span class="lang-switch">RU</span>
+            <i class="fas fa-user-circle"></i>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Спросите у цифрового<br>помощника «Гагарин»</h1>
+            <div class="hero-subhead">Новый интеллектуальный сервис аэропорта</div>
+            <div class="hero-description">
+                <strong>Гагарин Ассистент</strong> — это не просто программа, а инновационное решение для комфортного путешествия. 
+                Мы внедрили алгоритмы на основе искусственного интеллекта, которые помогают на всех этапах: от парковки до выхода на посадку.
+                Сервис постоянно обучается, чтобы отвечать ещё точнее.
+            </div>
+            <a href="#" class="btn-primary"><i class="far fa-comment-dots"></i> Попробовать сейчас</a>
+            <a href="#" class="btn-outline">Узнать больше</a>
+        </div>
+    </section>
+
+    <!-- Что умеет -->
+    <div class="container">
+        <h2 class="section-title">Что умеет помощник</h2>
+        <div class="card-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                <h3>Онлайн-регистрация и статус рейса</h3>
+                <p>Мгновенно сообщит время начала регистрации, номер выхода, задержки или изменения по вашему рейсу.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                <h3>Акции и спецпредложения</h3>
+                <p>Расскажет о скидках в магазинах аэропорта, парковках и услугах бизнес-залов.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>Навигация по терминалу</h3>
+                <p>Построит маршрут до нужного выхода, кафе, стойки регистрации или комнаты матери и ребенка.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-paw"></i></div>
+                <h3>Путешествие с животными</h3>
+                <p>Предоставит подробные правила перевозки питомцев и список ветеринарного контроля в аэропорту.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-car"></i></div>
+                <h3>Парковка и транспорт</h3>
+                <p>Поможет забронировать место на парковке, уточнит стоимость и наличие свободных мест онлайн.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-gift"></i></div>
+                <h3>Программа лояльности</h3>
+                <p>Подскажет, как стать участником «Гагарин Бонус» и копить баллы за каждое посещение.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Почему удобно -->
+    <div class="container">
+        <h2 class="section-title">Почему это удобно</h2>
+        <div class="benefits-list">
+            <div class="benefit-item"><i class="fas fa-clock"></i> Круглосуточно — на связи 24/7</div>
+            <div class="benefit-item"><i class="fas fa-bolt"></i> Мгновенный ответ — без ожидания</div>
+            <div class="benefit-item"><i class="fas fa-database"></i> Только актуальные данные из систем аэропорта</div>
+            <div class="benefit-item"><i class="fas fa-mobile-alt"></i> Работает на любых устройствах</div>
+            <div class="benefit-item"><i class="fas fa-robot"></i> Исключает человеческий фактор</div>
+            <div class="benefit-item"><i class="fas fa-graduation-cap"></i> Постоянное обучение — сервис становится умнее</div>
+        </div>
+    </div>
+
+    <!-- Как воспользоваться -->
+    <div class="container">
+        <h2 class="section-title">Как воспользоваться</h2>
+        <div class="howto-block">
+            <div class="howto-item">
+                <h4><i class="fas fa-globe"></i> На сайте аэропорта</h4>
+                <p>Нажмите на иконку чата в правом нижнем углу любой страницы сайта <strong>gagarin.aero</strong> и напишите сообщение.</p>
+                <p class="note-small">Если вы авторизованы в личном кабинете, помощник предложит персонализированные рекомендации.</p>
+            </div>
+            <div class="howto-item">
+                <h4><i class="fab fa-telegram"></i> В Телеграме</h4>
+                <p>Теперь цифровой ассистент доступен в мессенджере — переходите по ссылке и общайтесь в удобном формате.</p>
+                <a href="#" class="telegram-link"><i class="fab fa-telegram-plane"></i> @gagarin_assistant_bot</a>
+                <p class="note-small"><i class="far fa-shield"></i> Бот не запрашивает пароли и платёжные данные.</p>
+            </div>
+            <div class="howto-item">
+                <h4><i class="fas fa-qrcode"></i> В терминале</h4>
+                <p>Отсканируйте QR-код на стойках информации или посадочных талонах — чат-бот откроется сразу в браузере.</p>
+                <div class="qr-placeholder">
+                    <i class="fas fa-qrcode"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Приветствие чат-бота -->
+    <div class="container">
+        <div class="chat-preview">
+            <div class="chat-left">
+                <div class="avatar-icon">✈</div>
+                <div class="chat-bubble">
+                    <p><strong>Гагарин Ассистент</strong> приветствует вас! 👋<br>Я работаю 24/7 и постоянно учусь. Буду рад помочь с любым вопросом об аэропорте.</p>
+                    <div class="chat-tags">
+                        <span>Регистрация</span>
+                        <span>Рейс</span>
+                        <span>Багаж</span>
+                    </div>
+                    <div class="chat-meta">Аэропорт Гагарин · онлайн</div>
+                </div>
+            </div>
+            <div class="chat-expand">
+                <p><strong>✨ Мы расширяем возможности:</strong> скоро голосовой ввод и интеграция с расписанием.</p>
+                <p>Делитесь идеями через чат — они помогут сделать сервис ещё лучше!</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h5>Контакты</h5>
+                <ul>
+                    <li><i class="fas fa-phone-alt"></i> 8 (800) 100-0-333 (бесплатно по РФ)</li>
+                    <li><i class="fas fa-phone-alt"></i> +7 (8452) 99-99-99 (Саратов)</li>
+                    <li><i class="far fa-envelope"></i> help@gagarin.aero</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Саратов, аэропорт Гагарин</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Компания</h5>
+                <ul>
+                    <li><a href="#">Об аэропорте</a></li>
+                    <li><a href="#">Пресс-центр</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Партнёрам</h5>
+                <ul>
+                    <li><a href="#">Авиакомпаниям</a></li>
+                    <li><a href="#">Арендаторам</a></li>
+                    <li><a href="#">Реклама</a></li>
+                    <li><a href="#">Грузовые перевозки</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Сервисы</h5>
+                <ul>
+                    <li><a href="#">Онлайн-табло</a></li>
+                    <li><a href="#">Бизнес-зал</a></li>
+                    <li><a href="#">Услуги VIP</a></li>
+                    <li><a href="#">Для маломобильных</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Международный аэропорт «Гагарин»</span>
+            <span>
+                <a href="#">Обратная связь</a>
+                <a href="#">Карта сайта</a>
+            </span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Минимальный JavaScript для плавной прокрутки (опционально)
+    (function() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== "#" && href !== "") {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    })();
+</script>
+
+</body>
+</html>
